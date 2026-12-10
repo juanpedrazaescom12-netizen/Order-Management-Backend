@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StateChanged",
+  "type": "object",
+  "required": [
+    "eventId",
+    "type",
+    "occurredAt",
+    "orderId",
+    "previousStatus",
+    "status",
+    "version",
+    "details"
+  ],
+  "properties": {
+    "eventId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "type": {
+      "const": "StateChanged"
+    },
+    "occurredAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "orderId": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "previousStatus": {
+      "enum": [
+        null,
+        "Created",
+        "Paid",
+        "Forthcoming",
+        "Ready_Pickup",
+        "Delivered",
+        "Canceled"
+      ]
+    },
+    "status": {
+      "enum": [
+        "Created",
+        "Paid",
+        "Forthcoming",
+        "Ready_Pickup",
+        "Delivered",
+        "Canceled"
+      ]
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "details": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}
