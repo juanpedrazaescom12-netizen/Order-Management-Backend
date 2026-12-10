@@ -1,0 +1,13 @@
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/OrdersApplication.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/application/Events.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/application/OrderService.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/application/Ports.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/domain/DomainError.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/domain/Order.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/domain/Status.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/infra/Errors.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/infra/EventWorkers.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/infra/MongoAdapter.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/infra/PubSubAdapter.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/infra/RestApi.java
+/Users/jancarlospedrazaalcala/Downloads/order-management/backend/src/main/java/com/example/orders/infra/TransactionalUseCases.java

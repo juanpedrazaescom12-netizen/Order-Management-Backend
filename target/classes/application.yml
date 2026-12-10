@@ -1,0 +1,6 @@
+spring:
+  data:
+    mongodb:
+      uri: ${MONGO_URI:mongodb://localhost:27017/orders}
+pubsub:
+  url: ${PUBSUB_URL:http://localhost:8085}
